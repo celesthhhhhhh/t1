@@ -1,0 +1,11 @@
+{
+    "display_name": "Anti-Slop ✏️",
+    "loading_order": 9,
+    "version": "1.0.0",
+    "author": "Anti-Slop Extension",
+    "description": "Detects and removes AI writing clichés (slop) from character responses using semantic embedding similarity and LLM-powered rewriting.",
+    "js": "index.js",
+    "css": "style.css",
+    "homepage": "",
+    "tags": ["post-processing", "utility"]
+}

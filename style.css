@@ -1,0 +1,225 @@
+/* ─── Anti-Slop Extension Styles ─────────────────────────────────────────── */
+
+#anti-slop-panel {
+    padding: 8px 4px;
+    font-size: 0.9em;
+}
+
+.anti-slop-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 14px;
+}
+
+.anti-slop-header h3 {
+    margin: 0;
+    font-size: 1.05em;
+    letter-spacing: 0.02em;
+}
+
+.anti-slop-toggle-wrap {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.anti-slop-toggle-wrap label {
+    cursor: pointer;
+    font-size: 0.9em;
+    user-select: none;
+}
+
+/* Section blocks */
+.anti-slop-section {
+    margin-bottom: 14px;
+    padding-bottom: 14px;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.anti-slop-section:last-child {
+    border-bottom: none;
+    margin-bottom: 0;
+}
+
+.anti-slop-section h4 {
+    margin: 0 0 8px 0;
+    font-size: 0.88em;
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+    opacity: 0.6;
+}
+
+/* Form controls */
+.anti-slop-section label {
+    display: block;
+    margin-bottom: 7px;
+    font-size: 0.88em;
+    line-height: 1.4;
+}
+
+.anti-slop-section input[type="text"],
+.anti-slop-section input[type="password"],
+.anti-slop-section select,
+.anti-slop-section textarea {
+    display: block;
+    width: 100%;
+    margin-top: 3px;
+    padding: 5px 8px;
+    background: rgba(0, 0, 0, 0.25);
+    border: 1px solid rgba(255, 255, 255, 0.12);
+    border-radius: 5px;
+    color: inherit;
+    font-size: 0.87em;
+    box-sizing: border-box;
+}
+
+.anti-slop-section textarea {
+    resize: vertical;
+    min-height: 80px;
+    font-family: monospace;
+    font-size: 0.82em;
+    line-height: 1.5;
+}
+
+.anti-slop-section input[type="range"] {
+    display: block;
+    width: 100%;
+    margin-top: 4px;
+    cursor: pointer;
+}
+
+.anti-slop-threshold-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 0.88em;
+}
+
+#anti-slop-threshold-val {
+    font-weight: bold;
+    font-family: monospace;
+    min-width: 34px;
+    text-align: right;
+}
+
+/* Radio group */
+.anti-slop-radio-group {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.anti-slop-radio-group label {
+    margin-bottom: 0;
+    display: flex;
+    align-items: center;
+    gap: 7px;
+    cursor: pointer;
+}
+
+/* Checkbox row */
+.anti-slop-check-row {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    cursor: pointer;
+    font-size: 0.88em;
+    margin-bottom: 6px;
+}
+
+/* Progress */
+#anti-slop-embed-progress {
+    margin-top: 10px;
+}
+
+#anti-slop-embed-progress progress {
+    width: 100%;
+    height: 10px;
+    border-radius: 5px;
+    border: none;
+}
+
+#anti-slop-progress-text {
+    display: block;
+    font-size: 0.78em;
+    opacity: 0.65;
+    margin-top: 4px;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+/* Status line */
+#anti-slop-embed-status {
+    margin-top: 8px;
+    font-size: 0.82em;
+    opacity: 0.75;
+    min-height: 1.2em;
+}
+
+.anti-slop-small {
+    font-size: 0.78em;
+    opacity: 0.55;
+    margin-top: 4px;
+    line-height: 1.4;
+}
+
+/* Danger button */
+.anti-slop-danger {
+    color: #e05050 !important;
+    border-color: #c03030 !important;
+}
+.anti-slop-danger:hover {
+    background: rgba(192, 48, 48, 0.18) !important;
+}
+
+/* Button row */
+.anti-slop-btn-row {
+    display: flex;
+    gap: 8px;
+    flex-wrap: wrap;
+    margin-top: 8px;
+}
+
+/* ─── Chat Message Badge ───────────────────────────────────────────────────── */
+
+.anti-slop-badge {
+    display: inline-block;
+    font-size: 0.82em;
+    margin-left: 7px;
+    opacity: 0.55;
+    cursor: help;
+    vertical-align: middle;
+    user-select: none;
+    transition: opacity 0.2s ease;
+    position: relative;
+    top: -1px;
+}
+
+.anti-slop-badge:hover {
+    opacity: 1;
+}
+
+/* Tooltip on hover */
+.anti-slop-badge::after {
+    content: attr(data-tooltip);
+    position: absolute;
+    bottom: calc(100% + 6px);
+    left: 50%;
+    transform: translateX(-50%);
+    background: rgba(0, 0, 0, 0.85);
+    color: #eee;
+    font-size: 0.85em;
+    white-space: nowrap;
+    padding: 4px 9px;
+    border-radius: 5px;
+    pointer-events: none;
+    opacity: 0;
+    transition: opacity 0.15s;
+    z-index: 9999;
+}
+
+.anti-slop-badge:hover::after {
+    opacity: 1;
+}
